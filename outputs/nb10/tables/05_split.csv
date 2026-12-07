@@ -1,0 +1,5 @@
+split,Injury,Malfunction,Death,Other,Total
+train,1493,792,24,248,2557
+val,310,140,6,57,513
+test,341,150,6,37,534
+excluded_test_group,0,0,0,0,0
