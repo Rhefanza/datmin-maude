@@ -1,0 +1,230 @@
+[{"stream_name":"stderr","time":6.898668649,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.898721276,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.898726816,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.898734705,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.451122017,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.451152524,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.451157176,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.451160809,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":39.111057261,"data":"(4833, 10)\n"}
+,{"stream_name":"stdout","time":43.136035052,"data":"event_text\n"}
+,{"stream_name":"stdout","time":43.13607613,"data":"PHILIPS RECEIVED A REPORT FROM A CUSTOMER RELATED TO A PATIENT'S INJURY (REDDENING OF THE SKIN WITH A 3 CM\n"}
+,{"stream_name":"stdout","time":43.136087184,"data":"BLISTER) ON THE LOWER LEG OF THE PATIENT. THE PATIENT WAS SCANNED WITH THE DS HEAD COIL ON AN INGENIA 1.5T\n"}
+,{"stream_name":"stdout","time":43.136091995,"data":"SYSTEM.\n"}
+,{"stream_name":"stdout","time":43.136101101,"data":"\n"}
+,{"stream_name":"stdout","time":43.136105774,"data":"text_clean\n"}
+,{"stream_name":"stdout","time":43.136108804,"data":"philips received a report from a customer related to a patient s reddening of the skin with a cm blister on\n"}
+,{"stream_name":"stdout","time":43.136111885,"data":"the lower leg of the patient the patient was scanned with the ds head coil on an ingenia t system\n"}
+,{"stream_name":"stdout","time":43.136115284,"data":"\n"}
+,{"stream_name":"stdout","time":43.13611806,"data":"text_model\n"}
+,{"stream_name":"stdout","time":43.136120867,"data":"philips received a report from a customer related to a patient's (reddening of the skin with a 3 cm blister)\n"}
+,{"stream_name":"stdout","time":43.136123979,"data":"on the lower leg of the patient. the patient was scanned with the ds head coil on an ingenia 1.5t system.\n"}
+,{"stream_name":"stdout","time":43.136126884,"data":"\n"}
+,{"stream_name":"stdout","time":45.584324689,"data":"akurasi 0.587 macro-F1 0.185\n"}
+,{"stream_name":"stderr","time":45.757194517,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":45.75722544,"data":"\n"}
+,{"stream_name":"stderr","time":45.757229651,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":78.648165889,"data":"(3604, 256, 768) mencapai 256 token: 250\n"}
+,{"stream_name":"stdout","time":96.346873971,"data":"TF-IDF + NB        0.615\n"}
+,{"stream_name":"stdout","time":229.510437581,"data":"TF-IDF + LR        0.679\n"}
+,{"stream_name":"stdout","time":248.502733321,"data":"TF-IDF + SVM       0.664\n"}
+,{"stream_name":"stdout","time":361.916505929,"data":"TF-IDF + RF        0.580\n"}
+,{"stream_name":"stdout","time":379.107603215,"data":"BoW + NB           0.609\n"}
+,{"stream_name":"stdout","time":488.79611671,"data":"BoW + LR           0.624\n"}
+,{"stream_name":"stdout","time":510.312510005,"data":"BoW + SVM          0.644\n"}
+,{"stream_name":"stdout","time":622.732216822,"data":"BoW + RF           0.610\n"}
+,{"stream_name":"stdout","time":1025.195435877,"data":"BiomedBERT + BiLSTM 0.704 epoch [7, 10, 10, 9, 9, 10]\n"}
+,{"stream_name":"stdout","time":1435.196561844,"data":"BiomedBERT + Hybrid 0.748 epoch [9, 9, 10, 8, 10, 10]\n"}
+,{"stream_name":"stdout","time":1832.725633048,"data":"fold 1: kandidat 5, epoch 9\n"}
+,{"stream_name":"stdout","time":2229.569326973,"data":"fold 2: kandidat 5, epoch 10\n"}
+,{"stream_name":"stdout","time":2618.317595017,"data":"fold 3: kandidat 5, epoch 9\n"}
+,{"stream_name":"stdout","time":3001.154074033,"data":"fold 4: kandidat 5, epoch 6\n"}
+,{"stream_name":"stdout","time":3389.679593717,"data":"fold 5: kandidat 5, epoch 9\n"}
+,{"stream_name":"stdout","time":3873.038300881,"data":"BiomedBERT + Hybrid + tuning 0.750\n"}
+,{"stream_name":"stdout","time":3873.22564032,"data":"fold 1\n"}
+,{"stream_name":"stdout","time":4029.001110105,"data":"  epoch 1 loss 0.943\n"}
+,{"stream_name":"stdout","time":4170.856627075,"data":"  epoch 2 loss 0.554\n"}
+,{"stream_name":"stdout","time":4313.072342186,"data":"  epoch 3 loss 0.374\n"}
+,{"stream_name":"stdout","time":4317.571918177,"data":"  macro-F1 0.835\n"}
+,{"stream_name":"stdout","time":4317.889866185,"data":"fold 2\n"}
+,{"stream_name":"stdout","time":4460.676705714,"data":"  epoch 1 loss 0.896\n"}
+,{"stream_name":"stdout","time":4602.281536332,"data":"  epoch 2 loss 0.544\n"}
+,{"stream_name":"stdout","time":4745.083523199,"data":"  epoch 3 loss 0.337\n"}
+,{"stream_name":"stdout","time":4749.791520845,"data":"  macro-F1 0.754\n"}
+,{"stream_name":"stdout","time":4750.017502237,"data":"fold 3\n"}
+,{"stream_name":"stdout","time":4892.619846159,"data":"  epoch 1 loss 0.890\n"}
+,{"stream_name":"stdout","time":5033.918778891,"data":"  epoch 2 loss 0.533\n"}
+,{"stream_name":"stdout","time":5174.43321883,"data":"  epoch 3 loss 0.355\n"}
+,{"stream_name":"stdout","time":5179.376543921,"data":"  macro-F1 0.767\n"}
+,{"stream_name":"stdout","time":5179.576107988,"data":"fold 4\n"}
+,{"stream_name":"stdout","time":5320.95109838,"data":"  epoch 1 loss 0.863\n"}
+,{"stream_name":"stdout","time":5461.754822387,"data":"  epoch 2 loss 0.515\n"}
+,{"stream_name":"stdout","time":5601.370528601,"data":"  epoch 3 loss 0.338\n"}
+,{"stream_name":"stdout","time":5606.294237083,"data":"  macro-F1 0.779\n"}
+,{"stream_name":"stdout","time":5606.493721052,"data":"fold 5\n"}
+,{"stream_name":"stdout","time":5748.863243685,"data":"  epoch 1 loss 0.905\n"}
+,{"stream_name":"stdout","time":5891.959548085,"data":"  epoch 2 loss 0.541\n"}
+,{"stream_name":"stdout","time":6033.367498594,"data":"  epoch 3 loss 0.333\n"}
+,{"stream_name":"stdout","time":6038.213501637,"data":"  macro-F1 0.817\n"}
+,{"stream_name":"stdout","time":6038.414134057,"data":"seluruh data latih\n"}
+,{"stream_name":"stdout","time":6216.403497677,"data":"  epoch 1 loss 0.851\n"}
+,{"stream_name":"stdout","time":6392.982582943,"data":"  epoch 2 loss 0.498\n"}
+,{"stream_name":"stdout","time":6571.297666546,"data":"  epoch 3 loss 0.324\n"}
+,{"stream_name":"stdout","time":6576.765022935,"data":"rata-rata macro-F1 0.79\n"}
+,{"stream_name":"stdout","time":6630.829439555,"data":"{'Injury': 30, 'Malfunction': 30, 'Death': 6, 'Other': 30} total 97\n"}
+,{"stream_name":"stdout","time":6635.801026744,"data":"prediksi sama dengan hasil training: 1.0\n"}
+,{"stream_name":"stderr","time":6648.808504432,"data":"\rPartitionExplainer explainer:   3%|▎         | 3/97 [00:00\u003c?, ?it/s]\n"}
+,{"stream_name":"stderr","time":6652.148062545,"data":"\rPartitionExplainer explainer:   3%|▎         | 3/97 [00:00\u003c?, ?it/s]\rPartitionExplainer explainer:   5%|▌         | 5/97 [00:16\u003c02:33,  1.67s/it]\n"}
+,{"stream_name":"stderr","time":6653.853831219,"data":"\rPartitionExplainer explainer:   5%|▌         | 5/97 [00:16\u003c02:33,  1.67s/it]\rPartitionExplainer explainer:   6%|▌         | 6/97 [00:18\u003c02:33,  1.68s/it]\n"}
+,{"stream_name":"stderr","time":6655.716676333,"data":"\rPartitionExplainer explainer:   6%|▌         | 6/97 [00:18\u003c02:33,  1.68s/it]\rPartitionExplainer explainer:   7%|▋         | 7/97 [00:20\u003c02:37,  1.75s/it]\n"}
+,{"stream_name":"stderr","time":6660.458708008,"data":"\rPartitionExplainer explainer:   7%|▋         | 7/97 [00:20\u003c02:37,  1.75s/it]\rPartitionExplainer explainer:   8%|▊         | 8/97 [00:24\u003c04:08,  2.79s/it]\n"}
+,{"stream_name":"stderr","time":6662.222707958,"data":"\rPartitionExplainer explainer:   8%|▊         | 8/97 [00:24\u003c04:08,  2.79s/it]\rPartitionExplainer explainer:   9%|▉         | 9/97 [00:26\u003c03:35,  2.44s/it]\n"}
+,{"stream_name":"stderr","time":6664.455588538,"data":"\rPartitionExplainer explainer:   9%|▉         | 9/97 [00:26\u003c03:35,  2.44s/it]\rPartitionExplainer explainer:  10%|█         | 10/97 [00:28\u003c03:27,  2.38s/it]\n"}
+,{"stream_name":"stderr","time":6671.717544851,"data":"\rPartitionExplainer explainer:  10%|█         | 10/97 [00:28\u003c03:27,  2.38s/it]\rPartitionExplainer explainer:  11%|█▏        | 11/97 [00:36\u003c05:36,  3.92s/it]\n"}
+,{"stream_name":"stderr","time":6672.910818898,"data":"\rPartitionExplainer explainer:  11%|█▏        | 11/97 [00:36\u003c05:36,  3.92s/it]\rPartitionExplainer explainer:  12%|█▏        | 12/97 [00:37\u003c04:21,  3.07s/it]\n"}
+,{"stream_name":"stderr","time":6674.591127871,"data":"\rPartitionExplainer explainer:  12%|█▏        | 12/97 [00:37\u003c04:21,  3.07s/it]\rPartitionExplainer explainer:  13%|█▎        | 13/97 [00:38\u003c03:42,  2.65s/it]\n"}
+,{"stream_name":"stderr","time":6675.802197752,"data":"\rPartitionExplainer explainer:  13%|█▎        | 13/97 [00:38\u003c03:42,  2.65s/it]\rPartitionExplainer explainer:  14%|█▍        | 14/97 [00:40\u003c03:03,  2.21s/it]\n"}
+,{"stream_name":"stderr","time":6678.386174106,"data":"\rPartitionExplainer explainer:  14%|█▍        | 14/97 [00:40\u003c03:03,  2.21s/it]\rPartitionExplainer explainer:  15%|█▌        | 15/97 [00:42\u003c03:10,  2.32s/it]\n"}
+,{"stream_name":"stderr","time":6680.410143468,"data":"\rPartitionExplainer explainer:  15%|█▌        | 15/97 [00:42\u003c03:10,  2.32s/it]\rPartitionExplainer explainer:  16%|█▋        | 16/97 [00:44\u003c03:00,  2.23s/it]\n"}
+,{"stream_name":"stderr","time":6681.879317963,"data":"\rPartitionExplainer explainer:  16%|█▋        | 16/97 [00:44\u003c03:00,  2.23s/it]\rPartitionExplainer explainer:  18%|█▊        | 17/97 [00:46\u003c02:40,  2.00s/it]\n"}
+,{"stream_name":"stderr","time":6683.430620647,"data":"\rPartitionExplainer explainer:  18%|█▊        | 17/97 [00:46\u003c02:40,  2.00s/it]\rPartitionExplainer explainer:  19%|█▊        | 18/97 [00:47\u003c02:27,  1.87s/it]\n"}
+,{"stream_name":"stderr","time":6685.495989346,"data":"\rPartitionExplainer explainer:  19%|█▊        | 18/97 [00:47\u003c02:27,  1.87s/it]\rPartitionExplainer explainer:  20%|█▉        | 19/97 [00:49\u003c02:30,  1.93s/it]\n"}
+,{"stream_name":"stderr","time":6687.324507534,"data":"\rPartitionExplainer explainer:  20%|█▉        | 19/97 [00:49\u003c02:30,  1.93s/it]\rPartitionExplainer explainer:  21%|██        | 20/97 [00:51\u003c02:26,  1.90s/it]\n"}
+,{"stream_name":"stderr","time":6688.780040078,"data":"\rPartitionExplainer explainer:  21%|██        | 20/97 [00:51\u003c02:26,  1.90s/it]\rPartitionExplainer explainer:  22%|██▏       | 21/97 [00:53\u003c02:14,  1.76s/it]\n"}
+,{"stream_name":"stderr","time":6690.857562139,"data":"\rPartitionExplainer explainer:  22%|██▏       | 21/97 [00:53\u003c02:14,  1.76s/it]\rPartitionExplainer explainer:  23%|██▎       | 22/97 [00:55\u003c02:19,  1.86s/it]\n"}
+,{"stream_name":"stderr","time":6692.299857285,"data":"\rPartitionExplainer explainer:  23%|██▎       | 22/97 [00:55\u003c02:19,  1.86s/it]\rPartitionExplainer explainer:  24%|██▎       | 23/97 [00:56\u003c02:07,  1.73s/it]\n"}
+,{"stream_name":"stderr","time":6694.415593596,"data":"\rPartitionExplainer explainer:  24%|██▎       | 23/97 [00:56\u003c02:07,  1.73s/it]\rPartitionExplainer explainer:  25%|██▍       | 24/97 [00:58\u003c02:15,  1.85s/it]\n"}
+,{"stream_name":"stderr","time":6696.503586155,"data":"\rPartitionExplainer explainer:  25%|██▍       | 24/97 [00:58\u003c02:15,  1.85s/it]\rPartitionExplainer explainer:  26%|██▌       | 25/97 [01:00\u003c02:18,  1.92s/it]\n"}
+,{"stream_name":"stderr","time":6698.13057107,"data":"\rPartitionExplainer explainer:  26%|██▌       | 25/97 [01:00\u003c02:18,  1.92s/it]\rPartitionExplainer explainer:  27%|██▋       | 26/97 [01:02\u003c02:10,  1.83s/it]\n"}
+,{"stream_name":"stderr","time":6698.365136143,"data":"\rPartitionExplainer explainer:  27%|██▋       | 26/97 [01:02\u003c02:10,  1.83s/it]\rPartitionExplainer explainer:  28%|██▊       | 27/97 [01:02\u003c01:34,  1.35s/it]\n"}
+,{"stream_name":"stderr","time":6700.627208625,"data":"\rPartitionExplainer explainer:  28%|██▊       | 27/97 [01:02\u003c01:34,  1.35s/it]\rPartitionExplainer explainer:  29%|██▉       | 28/97 [01:04\u003c01:52,  1.63s/it]\n"}
+,{"stream_name":"stderr","time":6704.388319247,"data":"\rPartitionExplainer explainer:  29%|██▉       | 28/97 [01:04\u003c01:52,  1.63s/it]\rPartitionExplainer explainer:  30%|██▉       | 29/97 [01:08\u003c02:34,  2.27s/it]\n"}
+,{"stream_name":"stderr","time":6710.029681099,"data":"\rPartitionExplainer explainer:  30%|██▉       | 29/97 [01:08\u003c02:34,  2.27s/it]\rPartitionExplainer explainer:  31%|███       | 30/97 [01:14\u003c03:39,  3.28s/it]\n"}
+,{"stream_name":"stderr","time":6714.005731288,"data":"\rPartitionExplainer explainer:  31%|███       | 30/97 [01:14\u003c03:39,  3.28s/it]\rPartitionExplainer explainer:  32%|███▏      | 31/97 [01:18\u003c03:50,  3.49s/it]\n"}
+,{"stream_name":"stderr","time":6717.190072685,"data":"\rPartitionExplainer explainer:  32%|███▏      | 31/97 [01:18\u003c03:50,  3.49s/it]\rPartitionExplainer explainer:  33%|███▎      | 32/97 [01:21\u003c03:40,  3.40s/it]\n"}
+,{"stream_name":"stderr","time":6719.403981157,"data":"\rPartitionExplainer explainer:  33%|███▎      | 32/97 [01:21\u003c03:40,  3.40s/it]\rPartitionExplainer explainer:  34%|███▍      | 33/97 [01:23\u003c03:14,  3.04s/it]\n"}
+,{"stream_name":"stderr","time":6722.392732379,"data":"\rPartitionExplainer explainer:  34%|███▍      | 33/97 [01:23\u003c03:14,  3.04s/it]\rPartitionExplainer explainer:  35%|███▌      | 34/97 [01:26\u003c03:10,  3.02s/it]\n"}
+,{"stream_name":"stderr","time":6726.721510944,"data":"\rPartitionExplainer explainer:  35%|███▌      | 34/97 [01:26\u003c03:10,  3.02s/it]\rPartitionExplainer explainer:  36%|███▌      | 35/97 [01:31\u003c03:31,  3.42s/it]\n"}
+,{"stream_name":"stderr","time":6729.222320223,"data":"\rPartitionExplainer explainer:  36%|███▌      | 35/97 [01:31\u003c03:31,  3.42s/it]\rPartitionExplainer explainer:  37%|███▋      | 36/97 [01:33\u003c03:11,  3.14s/it]\n"}
+,{"stream_name":"stderr","time":6736.703974706,"data":"\rPartitionExplainer explainer:  37%|███▋      | 36/97 [01:33\u003c03:11,  3.14s/it]\rPartitionExplainer explainer:  38%|███▊      | 37/97 [01:41\u003c04:26,  4.45s/it]\n"}
+,{"stream_name":"stderr","time":6738.331854391,"data":"\rPartitionExplainer explainer:  38%|███▊      | 37/97 [01:41\u003c04:26,  4.45s/it]\rPartitionExplainer explainer:  39%|███▉      | 38/97 [01:42\u003c03:32,  3.60s/it]\n"}
+,{"stream_name":"stderr","time":6740.326547308,"data":"\rPartitionExplainer explainer:  39%|███▉      | 38/97 [01:42\u003c03:32,  3.60s/it]\rPartitionExplainer explainer:  40%|████      | 39/97 [01:44\u003c03:00,  3.12s/it]\n"}
+,{"stream_name":"stderr","time":6745.235461914,"data":"\rPartitionExplainer explainer:  40%|████      | 39/97 [01:44\u003c03:00,  3.12s/it]\rPartitionExplainer explainer:  41%|████      | 40/97 [01:49\u003c03:28,  3.66s/it]\n"}
+,{"stream_name":"stderr","time":6750.67497244,"data":"\rPartitionExplainer explainer:  41%|████      | 40/97 [01:49\u003c03:28,  3.66s/it]\rPartitionExplainer explainer:  42%|████▏     | 41/97 [01:55\u003c03:54,  4.19s/it]\n"}
+,{"stream_name":"stderr","time":6753.563255654,"data":"\rPartitionExplainer explainer:  42%|████▏     | 41/97 [01:55\u003c03:54,  4.19s/it]\rPartitionExplainer explainer:  43%|████▎     | 42/97 [01:57\u003c03:28,  3.79s/it]\n"}
+,{"stream_name":"stderr","time":6757.246804348,"data":"\rPartitionExplainer explainer:  43%|████▎     | 42/97 [01:57\u003c03:28,  3.79s/it]\rPartitionExplainer explainer:  44%|████▍     | 43/97 [02:01\u003c03:23,  3.77s/it]\n"}
+,{"stream_name":"stderr","time":6760.399242126,"data":"\rPartitionExplainer explainer:  44%|████▍     | 43/97 [02:01\u003c03:23,  3.77s/it]\rPartitionExplainer explainer:  45%|████▌     | 44/97 [02:04\u003c03:09,  3.58s/it]\n"}
+,{"stream_name":"stderr","time":6766.278334688,"data":"\rPartitionExplainer explainer:  45%|████▌     | 44/97 [02:04\u003c03:09,  3.58s/it]\rPartitionExplainer explainer:  46%|████▋     | 45/97 [02:10\u003c03:42,  4.27s/it]\n"}
+,{"stream_name":"stderr","time":6767.448182113,"data":"\rPartitionExplainer explainer:  46%|████▋     | 45/97 [02:10\u003c03:42,  4.27s/it]\rPartitionExplainer explainer:  47%|████▋     | 46/97 [02:11\u003c02:50,  3.34s/it]\n"}
+,{"stream_name":"stderr","time":6768.811222446,"data":"\rPartitionExplainer explainer:  47%|████▋     | 46/97 [02:11\u003c02:50,  3.34s/it]\rPartitionExplainer explainer:  48%|████▊     | 47/97 [02:13\u003c02:17,  2.75s/it]\n"}
+,{"stream_name":"stderr","time":6770.817626238,"data":"\rPartitionExplainer explainer:  48%|████▊     | 47/97 [02:13\u003c02:17,  2.75s/it]\rPartitionExplainer explainer:  49%|████▉     | 48/97 [02:15\u003c02:03,  2.53s/it]\n"}
+,{"stream_name":"stderr","time":6776.544190606,"data":"\rPartitionExplainer explainer:  49%|████▉     | 48/97 [02:15\u003c02:03,  2.53s/it]\rPartitionExplainer explainer:  51%|█████     | 49/97 [02:20\u003c02:47,  3.49s/it]\n"}
+,{"stream_name":"stderr","time":6778.655976725,"data":"\rPartitionExplainer explainer:  51%|█████     | 49/97 [02:20\u003c02:47,  3.49s/it]\rPartitionExplainer explainer:  52%|█████▏    | 50/97 [02:23\u003c02:24,  3.07s/it]\n"}
+,{"stream_name":"stderr","time":6780.270510098,"data":"\rPartitionExplainer explainer:  52%|█████▏    | 50/97 [02:23\u003c02:24,  3.07s/it]\rPartitionExplainer explainer:  53%|█████▎    | 51/97 [02:24\u003c02:01,  2.64s/it]\n"}
+,{"stream_name":"stderr","time":6784.575877418,"data":"\rPartitionExplainer explainer:  53%|█████▎    | 51/97 [02:24\u003c02:01,  2.64s/it]\rPartitionExplainer explainer:  54%|█████▎    | 52/97 [02:28\u003c02:20,  3.13s/it]\n"}
+,{"stream_name":"stderr","time":6788.232181591,"data":"\rPartitionExplainer explainer:  54%|█████▎    | 52/97 [02:28\u003c02:20,  3.13s/it]\rPartitionExplainer explainer:  55%|█████▍    | 53/97 [02:32\u003c02:24,  3.29s/it]\n"}
+,{"stream_name":"stderr","time":6789.636610293,"data":"\rPartitionExplainer explainer:  55%|█████▍    | 53/97 [02:32\u003c02:24,  3.29s/it]\rPartitionExplainer explainer:  56%|█████▌    | 54/97 [02:33\u003c01:57,  2.73s/it]\n"}
+,{"stream_name":"stderr","time":6794.613526337,"data":"\rPartitionExplainer explainer:  56%|█████▌    | 54/97 [02:33\u003c01:57,  2.73s/it]\rPartitionExplainer explainer:  57%|█████▋    | 55/97 [02:38\u003c02:22,  3.40s/it]\n"}
+,{"stream_name":"stderr","time":6797.150844348,"data":"\rPartitionExplainer explainer:  57%|█████▋    | 55/97 [02:38\u003c02:22,  3.40s/it]\rPartitionExplainer explainer:  58%|█████▊    | 56/97 [02:41\u003c02:08,  3.14s/it]\n"}
+,{"stream_name":"stderr","time":6798.804580643,"data":"\rPartitionExplainer explainer:  58%|█████▊    | 56/97 [02:41\u003c02:08,  3.14s/it]\rPartitionExplainer explainer:  59%|█████▉    | 57/97 [02:43\u003c01:47,  2.70s/it]\n"}
+,{"stream_name":"stderr","time":6800.037109924,"data":"\rPartitionExplainer explainer:  59%|█████▉    | 57/97 [02:43\u003c01:47,  2.70s/it]\rPartitionExplainer explainer:  60%|█████▉    | 58/97 [02:44\u003c01:28,  2.26s/it]\n"}
+,{"stream_name":"stderr","time":6801.263297907,"data":"\rPartitionExplainer explainer:  60%|█████▉    | 58/97 [02:44\u003c01:28,  2.26s/it]\rPartitionExplainer explainer:  61%|██████    | 59/97 [02:45\u003c01:14,  1.95s/it]\n"}
+,{"stream_name":"stderr","time":6803.035688215,"data":"\rPartitionExplainer explainer:  61%|██████    | 59/97 [02:45\u003c01:14,  1.95s/it]\rPartitionExplainer explainer:  62%|██████▏   | 60/97 [02:47\u003c01:10,  1.90s/it]\n"}
+,{"stream_name":"stderr","time":6806.21882914,"data":"\rPartitionExplainer explainer:  62%|██████▏   | 60/97 [02:47\u003c01:10,  1.90s/it]\rPartitionExplainer explainer:  63%|██████▎   | 61/97 [02:50\u003c01:22,  2.28s/it]\n"}
+,{"stream_name":"stderr","time":6807.070211246,"data":"\rPartitionExplainer explainer:  63%|██████▎   | 61/97 [02:50\u003c01:22,  2.28s/it]\rPartitionExplainer explainer:  64%|██████▍   | 62/97 [02:51\u003c01:04,  1.85s/it]\n"}
+,{"stream_name":"stderr","time":6808.610782408,"data":"\rPartitionExplainer explainer:  64%|██████▍   | 62/97 [02:51\u003c01:04,  1.85s/it]\rPartitionExplainer explainer:  65%|██████▍   | 63/97 [02:52\u003c00:59,  1.76s/it]\n"}
+,{"stream_name":"stderr","time":6814.856261746,"data":"\rPartitionExplainer explainer:  65%|██████▍   | 63/97 [02:52\u003c00:59,  1.76s/it]\rPartitionExplainer explainer:  66%|██████▌   | 64/97 [02:59\u003c01:42,  3.11s/it]\n"}
+,{"stream_name":"stderr","time":6820.753578261,"data":"\rPartitionExplainer explainer:  66%|██████▌   | 64/97 [02:59\u003c01:42,  3.11s/it]\rPartitionExplainer explainer:  67%|██████▋   | 65/97 [03:05\u003c02:06,  3.94s/it]\n"}
+,{"stream_name":"stderr","time":6824.133521068,"data":"\rPartitionExplainer explainer:  67%|██████▋   | 65/97 [03:05\u003c02:06,  3.94s/it]\rPartitionExplainer explainer:  68%|██████▊   | 66/97 [03:08\u003c01:56,  3.77s/it]\n"}
+,{"stream_name":"stderr","time":6827.359820303,"data":"\rPartitionExplainer explainer:  68%|██████▊   | 66/97 [03:08\u003c01:56,  3.77s/it]\rPartitionExplainer explainer:  69%|██████▉   | 67/97 [03:11\u003c01:48,  3.61s/it]\n"}
+,{"stream_name":"stderr","time":6830.295295927,"data":"\rPartitionExplainer explainer:  69%|██████▉   | 67/97 [03:11\u003c01:48,  3.61s/it]\rPartitionExplainer explainer:  70%|███████   | 68/97 [03:14\u003c01:38,  3.41s/it]\n"}
+,{"stream_name":"stderr","time":6835.206205273,"data":"\rPartitionExplainer explainer:  70%|███████   | 68/97 [03:14\u003c01:38,  3.41s/it]\rPartitionExplainer explainer:  71%|███████   | 69/97 [03:19\u003c01:48,  3.86s/it]\n"}
+,{"stream_name":"stderr","time":6837.498204342,"data":"\rPartitionExplainer explainer:  71%|███████   | 69/97 [03:19\u003c01:48,  3.86s/it]\rPartitionExplainer explainer:  72%|███████▏  | 70/97 [03:21\u003c01:31,  3.39s/it]\n"}
+,{"stream_name":"stderr","time":6840.168333443,"data":"\rPartitionExplainer explainer:  72%|███████▏  | 70/97 [03:21\u003c01:31,  3.39s/it]\rPartitionExplainer explainer:  73%|███████▎  | 71/97 [03:24\u003c01:22,  3.17s/it]\n"}
+,{"stream_name":"stderr","time":6841.574573176,"data":"\rPartitionExplainer explainer:  73%|███████▎  | 71/97 [03:24\u003c01:22,  3.17s/it]\rPartitionExplainer explainer:  74%|███████▍  | 72/97 [03:25\u003c01:06,  2.64s/it]\n"}
+,{"stream_name":"stderr","time":6844.916415197,"data":"\rPartitionExplainer explainer:  74%|███████▍  | 72/97 [03:25\u003c01:06,  2.64s/it]\rPartitionExplainer explainer:  75%|███████▌  | 73/97 [03:29\u003c01:08,  2.84s/it]\n"}
+,{"stream_name":"stderr","time":6845.894083595,"data":"\rPartitionExplainer explainer:  75%|███████▌  | 73/97 [03:29\u003c01:08,  2.84s/it]\rPartitionExplainer explainer:  76%|███████▋  | 74/97 [03:30\u003c00:52,  2.29s/it]\n"}
+,{"stream_name":"stderr","time":6847.544215105,"data":"\rPartitionExplainer explainer:  76%|███████▋  | 74/97 [03:30\u003c00:52,  2.29s/it]\rPartitionExplainer explainer:  77%|███████▋  | 75/97 [03:31\u003c00:46,  2.10s/it]\n"}
+,{"stream_name":"stderr","time":6851.758806397,"data":"\rPartitionExplainer explainer:  77%|███████▋  | 75/97 [03:31\u003c00:46,  2.10s/it]\rPartitionExplainer explainer:  78%|███████▊  | 76/97 [03:36\u003c00:57,  2.73s/it]\n"}
+,{"stream_name":"stderr","time":6858.863260947,"data":"\rPartitionExplainer explainer:  78%|███████▊  | 76/97 [03:36\u003c00:57,  2.73s/it]\rPartitionExplainer explainer:  79%|███████▉  | 77/97 [03:43\u003c01:20,  4.05s/it]\n"}
+,{"stream_name":"stderr","time":6860.826104919,"data":"\rPartitionExplainer explainer:  79%|███████▉  | 77/97 [03:43\u003c01:20,  4.05s/it]\rPartitionExplainer explainer:  80%|████████  | 78/97 [03:45\u003c01:04,  3.42s/it]\n"}
+,{"stream_name":"stderr","time":6864.593968655,"data":"\rPartitionExplainer explainer:  80%|████████  | 78/97 [03:45\u003c01:04,  3.42s/it]\rPartitionExplainer explainer:  81%|████████▏ | 79/97 [03:48\u003c01:03,  3.52s/it]\n"}
+,{"stream_name":"stderr","time":6868.569854992,"data":"\rPartitionExplainer explainer:  81%|████████▏ | 79/97 [03:48\u003c01:03,  3.52s/it]\rPartitionExplainer explainer:  82%|████████▏ | 80/97 [03:52\u003c01:02,  3.66s/it]\n"}
+,{"stream_name":"stderr","time":6871.622443971,"data":"\rPartitionExplainer explainer:  82%|████████▏ | 80/97 [03:52\u003c01:02,  3.66s/it]\rPartitionExplainer explainer:  84%|████████▎ | 81/97 [03:55\u003c00:55,  3.48s/it]\n"}
+,{"stream_name":"stderr","time":6873.308674562,"data":"\rPartitionExplainer explainer:  84%|████████▎ | 81/97 [03:55\u003c00:55,  3.48s/it]\rPartitionExplainer explainer:  85%|████████▍ | 82/97 [03:57\u003c00:44,  2.94s/it]\n"}
+,{"stream_name":"stderr","time":6877.057532508,"data":"\rPartitionExplainer explainer:  85%|████████▍ | 82/97 [03:57\u003c00:44,  2.94s/it]\rPartitionExplainer explainer:  86%|████████▌ | 83/97 [04:01\u003c00:44,  3.18s/it]\n"}
+,{"stream_name":"stderr","time":6879.029409402,"data":"\rPartitionExplainer explainer:  86%|████████▌ | 83/97 [04:01\u003c00:44,  3.18s/it]\rPartitionExplainer explainer:  87%|████████▋ | 84/97 [04:03\u003c00:36,  2.82s/it]\n"}
+,{"stream_name":"stderr","time":6880.640392985,"data":"\rPartitionExplainer explainer:  87%|████████▋ | 84/97 [04:03\u003c00:36,  2.82s/it]\rPartitionExplainer explainer:  88%|████████▊ | 85/97 [04:05\u003c00:29,  2.46s/it]\n"}
+,{"stream_name":"stderr","time":6883.633949783,"data":"\rPartitionExplainer explainer:  88%|████████▊ | 85/97 [04:05\u003c00:29,  2.46s/it]\rPartitionExplainer explainer:  89%|████████▊ | 86/97 [04:07\u003c00:28,  2.62s/it]\n"}
+,{"stream_name":"stderr","time":6885.750189385,"data":"\rPartitionExplainer explainer:  89%|████████▊ | 86/97 [04:07\u003c00:28,  2.62s/it]\rPartitionExplainer explainer:  90%|████████▉ | 87/97 [04:10\u003c00:24,  2.47s/it]\n"}
+,{"stream_name":"stderr","time":6891.69180938,"data":"\rPartitionExplainer explainer:  90%|████████▉ | 87/97 [04:10\u003c00:24,  2.47s/it]\rPartitionExplainer explainer:  91%|█████████ | 88/97 [04:16\u003c00:31,  3.51s/it]\n"}
+,{"stream_name":"stderr","time":6893.205608117,"data":"\rPartitionExplainer explainer:  91%|█████████ | 88/97 [04:16\u003c00:31,  3.51s/it]\rPartitionExplainer explainer:  92%|█████████▏| 89/97 [04:17\u003c00:23,  2.91s/it]\n"}
+,{"stream_name":"stderr","time":6897.965645422,"data":"\rPartitionExplainer explainer:  92%|█████████▏| 89/97 [04:17\u003c00:23,  2.91s/it]\rPartitionExplainer explainer:  93%|█████████▎| 90/97 [04:22\u003c00:24,  3.47s/it]\n"}
+,{"stream_name":"stderr","time":6899.648022068,"data":"\rPartitionExplainer explainer:  93%|█████████▎| 90/97 [04:22\u003c00:24,  3.47s/it]\rPartitionExplainer explainer:  94%|█████████▍| 91/97 [04:24\u003c00:17,  2.93s/it]\n"}
+,{"stream_name":"stderr","time":6901.292182045,"data":"\rPartitionExplainer explainer:  94%|█████████▍| 91/97 [04:24\u003c00:17,  2.93s/it]\rPartitionExplainer explainer:  95%|█████████▍| 92/97 [04:25\u003c00:12,  2.55s/it]\n"}
+,{"stream_name":"stderr","time":6905.952128873,"data":"\rPartitionExplainer explainer:  95%|█████████▍| 92/97 [04:25\u003c00:12,  2.55s/it]\rPartitionExplainer explainer:  96%|█████████▌| 93/97 [04:30\u003c00:12,  3.18s/it]\n"}
+,{"stream_name":"stderr","time":6907.816485065,"data":"\rPartitionExplainer explainer:  96%|█████████▌| 93/97 [04:30\u003c00:12,  3.18s/it]\rPartitionExplainer explainer:  97%|█████████▋| 94/97 [04:32\u003c00:08,  2.78s/it]\n"}
+,{"stream_name":"stderr","time":6909.309384568,"data":"\rPartitionExplainer explainer:  97%|█████████▋| 94/97 [04:32\u003c00:08,  2.78s/it]\rPartitionExplainer explainer:  98%|█████████▊| 95/97 [04:33\u003c00:04,  2.40s/it]\n"}
+,{"stream_name":"stderr","time":6912.191193195,"data":"\rPartitionExplainer explainer:  98%|█████████▊| 95/97 [04:33\u003c00:04,  2.40s/it]\rPartitionExplainer explainer:  99%|█████████▉| 96/97 [04:36\u003c00:02,  2.54s/it]\n"}
+,{"stream_name":"stderr","time":6913.765781577,"data":"\rPartitionExplainer explainer:  99%|█████████▉| 96/97 [04:36\u003c00:02,  2.54s/it]\rPartitionExplainer explainer: 100%|██████████| 97/97 [04:38\u003c00:00,  2.25s/it]\n"}
+,{"stream_name":"stderr","time":6916.956434931,"data":"\rPartitionExplainer explainer: 100%|██████████| 97/97 [04:38\u003c00:00,  2.25s/it]\rPartitionExplainer explainer: 98it [04:41,  2.53s/it]                        \n"}
+,{"stream_name":"stderr","time":6916.957360654,"data":"\rPartitionExplainer explainer: 98it [04:41,  2.53s/it]                        \rPartitionExplainer explainer: 98it [04:41,  2.96s/it]\n"}
+,{"stream_name":"stderr","time":6917.15709737,"data":"\rPartitionExplainer explainer: 98it [04:41,  2.96s/it]\n"}
+,{"stream_name":"stderr","time":6917.157122609,"data":"\n"}
+,{"stream_name":"stderr","time":6917.157127284,"data":"\n"}
+,{"stream_name":"stdout","time":6923.069869375,"data":"BART salah 67 dari 534 laporan uji (12.5%)\n"}
+,{"stream_name":"stdout","time":6923.34071115,"data":"18570131 | label Malfunction | prediksi Injury (1.00)\n"}
+,{"stream_name":"stdout","time":6923.340773949,"data":"SIEMENS HEALTHINEERS WAS NOTIFIED THAT A PATIENT SUSTAINED AN INJURY OF UNKNOWN SEVERITY DURING A HAMSTRING\n"}
+,{"stream_name":"stdout","time":6923.340782752,"data":"ATTACHMENT BILATERAL MRI EXAMINATION WITH THE MAGENETOM SOLA SYSTEM. SIEMENS HEALTHINEERS WAS INFORMED THAT\n"}
+,{"stream_name":"stdout","time":6923.340787732,"data":"THE PATIENT HAD REDNESS ON HIS LOWER BACK AND AN APPROXIMATELY 2CM BURN ON HIS PENIS. THE SEVERITY OF THE BURN\n"}
+,{"stream_name":"stdout","time":6923.340792447,"data":"IS UNKNOWN TO SIEMENS HEALTHINEERS AS OF THE DATE OF THIS REPORT. ADDITIONAL INFORMATION HAS BEEN REQUESTED\n"}
+,{"stream_name":"stdout","time":6923.340797091,"data":"FROM THE CUSTOMER FACILITY REGARDING THE EVENT, EXTENT OF THE ... \n"}
+,{"stream_name":"stdout","time":6923.340801627,"data":"\n"}
+,{"stream_name":"stdout","time":6923.340805824,"data":"20852017 | label Injury | prediksi Death (1.00)\n"}
+,{"stream_name":"stdout","time":6923.340810617,"data":"SIEMENS HEALTHINEERS WAS NOTIFIED OF AN ADVERSE EVENT ASSOCIATED WITH THE MAGNETOM ESSENZA SYSTEM. ON (B)(6)\n"}
+,{"stream_name":"stdout","time":6923.340815211,"data":"2024, A DEBILITATED PATIENT UNDERGOING CANCER TREATMENT IN THE HOSPITAL ICU WAS LYING ON THE PTAB (PATIENT\n"}
+,{"stream_name":"stdout","time":6923.340819685,"data":"TABLE) FOR A SCAN AND REQUIRED OXYGEN DUE TO THEIR CRITICAL CONDITION. AFTER THE SCAN WAS COMPLETED, THE\n"}
+,{"stream_name":"stdout","time":6923.340824361,"data":"HOSPITAL INFIRMARY TEAM, WHICH WAS NOT TRAINED IN MR SAFETY PROTOCOLS, MISTAKENLY BROUGHT A FERROMAGNETIC\n"}
+,{"stream_name":"stdout","time":6923.340835197,"data":"OXYGEN TANK INTO THE SCANNING ROOM WHICH WAS ATTRACTED TO THE MR ... \n"}
+,{"stream_name":"stdout","time":6923.340839393,"data":"\n"}
+,{"stream_name":"stdout","time":6923.340859511,"data":"851361 | label Other | prediksi Malfunction (1.00)\n"}
+,{"stream_name":"stdout","time":6923.340864926,"data":"IT WAS REPORTED THAT THE IMAGE, RESULTING FROM AN MRI SCAN, WAS UNEVEN WHEN USING 8-CHANNEL HEAD AND NECK COIL\n"}
+,{"stream_name":"stdout","time":6923.340870363,"data":"AND USING THE DIFFUSION AND ASSET PROTOCOLS. THE CONCERN IS THAT THERE MAYBE A POSSIBILITY OF MISDIAGNOSIS. \n"}
+,{"stream_name":"stdout","time":6923.340875907,"data":"\n"}
+,{"stream_name":"stdout","time":6923.34088075,"data":"1518505 | label Injury | prediksi Other (1.00)\n"}
+,{"stream_name":"stdout","time":6923.340885102,"data":"THIS REPORT IS BEING FILED UPON NOTIFICATION FROM OUR MR MFR TO SUBMIT THIS SITUATION WHICH HAPPENED IN\n"}
+,{"stream_name":"stdout","time":6923.340889689,"data":"FOREIGN COUNTRY. PROBLEM: A SITE EMAIL WAS SENT TO PHILIPS INDICATING MANY PTS OVER A YEAR'S TIME LENGTH WERE\n"}
+,{"stream_name":"stdout","time":6923.340894315,"data":"MRI SCANNED FOR NEUROSURGERY WITH A TR HEAD COIL AND A LEKSELL STEREOTACTIC COORDINATE FRAME, TYPE G. SIX PTS\n"}
+,{"stream_name":"stdout","time":6923.340899043,"data":"DURING THIS TIME DEVELOPED A THIRD DEGREE BURN AFTER THEIR EXAM. ALL THE BURNS WERE LOCATED ON THE FOREHEAD AT\n"}
+,{"stream_name":"stdout","time":6923.340903671,"data":"THE CONTACT POINT OF THE FRAME'S FIXATION POSTS AND THE SKIN. \n"}
+,{"stream_name":"stdout","time":6923.340919357,"data":"\n"}
+,{"stream_name":"stdout","time":6923.340923647,"data":"10240652 | label Malfunction | prediksi Injury (1.00)\n"}
+,{"stream_name":"stdout","time":6923.340929587,"data":"SIEMENS WAS NOTIFIED ABOUT AN INCIDENT THAT OCCURRED ON THE MAGNETOM SOLA SYSTEM. PATIENT WAS POSITIONED\n"}
+,{"stream_name":"stdout","time":6923.340934242,"data":"HEADFIRST ON THE TABLE AND COMPLETED HER CERVICAL AND THORACIC SPINE STUDIES. AS THE PATIENT WAS BEING REMOVED\n"}
+,{"stream_name":"stdout","time":6923.340945217,"data":"FROM THE BORE OF THE MRI MACHINE, THE PATIENT SCREAMED. THE PATIENT INFORMED THE TECHNOLOGIST THAT HER\n"}
+,{"stream_name":"stdout","time":6923.34096294,"data":"SHOULDER HURT. THE PATIENT WAS THEN PLACED IN THE WHEELCHAIR AND LEFT THE FACILITY. LATER THE PATIENT HAD\n"}
+,{"stream_name":"stdout","time":6923.340968375,"data":"FOLLOW-UP X-RAYS THAT SHOWED SHE HAD AN IMPACTED HUMERUS FRACTURE. ... \n"}
+,{"stream_name":"stdout","time":6923.340973561,"data":"\n"}
+,{"stream_name":"stderr","time":6929.182958277,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6929.182987918,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6929.315179658,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6929.315220487,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6930.033231426,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6930.22536943,"data":"[NbConvertApp] Writing 1805086 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6932.83535828,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6933.670679782,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":6933.670725044,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.671001557,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.671268865,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.671422218,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.671720543,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.671925587,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.67211066,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.672268901,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.672434868,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.672635946,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.672878402,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.673075286,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.673296305,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":6933.6735161,"data":"[NbConvertApp] Writing 896765 bytes to __results__.html\n"}
+]

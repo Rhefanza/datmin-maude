@@ -1,0 +1,8 @@
+{
+  "torch": "2.11.0+cu130",
+  "transformers": "5.20.2",
+  "sklearn": "1.6.1",
+  "shap": "0.54.1",
+  "pandas": "2.3.3",
+  "gpu": "Tesla T4"
+}

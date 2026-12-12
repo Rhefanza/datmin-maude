@@ -1,0 +1,10 @@
+python-docx
+docx2pdf
+PyMuPDF
+matplotlib
+pandas
+numpy
+scikit-learn
+openpyxl
+Pillow
+requests

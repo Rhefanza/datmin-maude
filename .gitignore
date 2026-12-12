@@ -1,7 +1,7 @@
 .env
-kaggle.json
-access_token
-*.log
-.ipynb_checkpoints/
-outputs/nb08_smoke/
+*.env
 __pycache__/
+.ipynb_checkpoints/
+access_token*
+kaggle.json
+~$*
